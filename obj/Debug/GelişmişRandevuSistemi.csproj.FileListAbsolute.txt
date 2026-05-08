@@ -1,0 +1,7 @@
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\obj\Debug\GelişmişRandevuSistemi.csproj.AssemblyReference.cache
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\obj\Debug\GelişmişRandevuSistemi.csproj.CoreCompileInputs.cache
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\bin\Debug\Gelişmiş Randevu Sistemi.exe.config
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\bin\Debug\Gelişmiş Randevu Sistemi.exe
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\bin\Debug\Gelişmiş Randevu Sistemi.pdb
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\obj\Debug\Gelişmiş Randevu Sistemi.exe
+C:\Users\burukali\source\repos\RandomDenemeler\Gelişmiş Randevu Sistemi\obj\Debug\Gelişmiş Randevu Sistemi.pdb
