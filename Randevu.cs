@@ -23,7 +23,7 @@ namespace Gelişmiş_Randevu_Sistemi
 
         public Hasta RandevuSahibi { get; private set; }
 
-        public Randevu(RandevuTipi randevuTuru , DateTime randevuBaslangic  , Hasta randevuSahibi)
+        public Randevu(RandevuTipi randevuTuru , DateTime randevuBaslangic, DateTime dateTime, Hasta randevuSahibi)
         {
             RandevuTuru = randevuTuru;
             Randevuaslangic = randevuBaslangic;   

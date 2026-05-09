@@ -93,12 +93,11 @@ namespace GelişmişRandevuSistemi
                             {
                                 Console.WriteLine("Hatalı tarih formatı! Lütfen tekrar deneyin.");
                             }
-
-                            Randevu yeniRandevu = new Randevu(secilenPolikinlik, randevuTime, bulunanHasta);
-                            bulunanHasta.RandevuEkle(yeniRandevu);
+                            Randevu r = new Randevu(Randevu.RandevuTipi.Dis, DateTime.Now, DateTime.Now.AddHours(1), bulunanHasta);
+                            bulunanHasta.RandevuEkle(r);
 
                             Console.WriteLine($"\nBaşarılı: {bulunanHasta.HastaAdi} için {secilenPolikinlik} randevusu {randevuTime} tarihine oluşturuldu.");
-
+                            
                         }
 
                         else if (islemSecim == 2)
@@ -183,4 +182,3 @@ namespace GelişmişRandevuSistemi
     }
 }
 
-//Randevu r = new Randevu(Randevu.RandevuTipi.Dis, DateTime.Now, DateTime.Now.AddHours(1), bulunanHasta);
